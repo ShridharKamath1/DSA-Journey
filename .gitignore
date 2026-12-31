@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- DSA-Journey Automation ---
+# Never commit local credentials, cookies, raw logs, or drop-in inbox files
+automation/logs/
+automation/state/*.local.json
+automation/state/*.cookie*
+automation/state/secrets*
+automation/inbox/**
+!automation/inbox/.gitkeep
+!automation/inbox/README.md
+*.cookie
+*.cookies
+cookies.json
+cookies.txt
+.env.*
+!automation/.env.example
+
